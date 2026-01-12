@@ -11,7 +11,7 @@ char* change(char *s)//changes the first character of the argument string
     
     strcpy(s_out, s);
     
-    s_out[0]--;
+    s_out[0]--; //= 'a';
 
     return s_out;
 
