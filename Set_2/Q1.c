@@ -103,7 +103,7 @@ int main(){
 	ll_1 = create_list(ll_1);
 	display(ll_1);
 
-	splitN(ll_1, &ll_2, &ll_3, 4);
+	splitN(ll_1, &ll_2, &ll_3, 2);
 
 	display(ll_2);
 	display(ll_3);
