@@ -1,8 +1,9 @@
 # CS3201: Programming and Data Structures II
 
-This repository contains code I wrote while taking CS3201, offered by the Department of Computational and Data Sciences, IISER Kolkata, in the Autumn semester of 2025.
+This repository contains code I wrote while taking CS3201, offered by the Department of Computational and Data Sciences, IISER Kolkata, in the Spring semester of 2026.
 
 **Instructor:** Dr. Kripabandhu Ghosh and Dr. Saptarshi Payne 
+
 **Language:** C
 
 It includes solved problem sets and class test, shared as a reference for future students. Please use them to check your understanding after attempting the problems yourself.
