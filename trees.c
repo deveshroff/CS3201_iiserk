@@ -1,4 +1,4 @@
-//this is tree
+//Structure of Tree
 #include <stdio.h>
 
 struct node{
